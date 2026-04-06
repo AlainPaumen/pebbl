@@ -1,0 +1,10 @@
+{
+  "app_title": "Pebbl - Suivi des Dépenses et Revenus",
+  "welcome_message": "Bienvenue sur Pebbl!",
+  "nav_home": "Accueil",
+  "nav_upload": "Télécharger",
+  "button_save": "Enregistrer",
+  "button_cancel": "Annuler",
+  "button_delete": "Supprimer",
+  "button_edit": "Modifier"
+}
